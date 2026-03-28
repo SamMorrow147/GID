@@ -1,0 +1,2 @@
+sass --watch "E:\themeforest-project\crative-agency\assets\scss\main.scss":"E:\themeforest-project\crative-agency\assets\css\style.css"
+

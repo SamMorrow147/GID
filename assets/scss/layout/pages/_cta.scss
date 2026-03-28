@@ -1,0 +1,109 @@
+@use '../../utils' as *;
+
+
+// home cta section here
+
+.ab-cta {
+  position: relative;
+  z-index: 2;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+z-index: 100;
+  @media #{$sm,$xs} {
+
+    height: 400px;
+
+  }
+
+  @media #{$md} {
+
+    height: 500px;
+
+  }
+
+  &-title {
+    font-family: var(--teko);
+    font-weight: 700;
+    font-size: 100px;
+    line-height: 108%;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    color: $white;
+
+    @media #{$sm,$xs} {
+            font-size: 30px;
+            margin-bottom: 20px;
+
+
+        }
+    @media #{$md} {
+            font-size: 45px;
+
+
+        }
+
+        @media #{$xl} {
+            font-size: 70px;
+
+
+        }
+        @media #{$lg} {
+            font-size: 50px;
+
+
+        }
+  }
+  &-wrapper{
+    border-left: 4px solid $primary-color;
+    padding-left: 48px;
+  }
+&-btn {
+     position: relative;
+border-radius: 77px;
+padding: 3px;
+width: 80px;
+height: 80px;
+line-height: 70px;
+text-align: center;
+display: inline-block;
+background-color: $primary-color;
+text-align: center;
+&::before{
+  content: '';
+   border: 1px solid $white;
+   position: absolute;
+   @include center();
+ 
+   width: 104px;
+   height: 104px;
+   border-radius: 77px;
+}
+      }
+  &-home-2 {
+
+    position: relative;
+    z-index: 2;
+
+
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 12px;
+
+    .ab-cta {
+
+      &-btn {
+        width: 70px;
+        height: 70px;
+        text-align: center;
+        line-height: 70px;
+      }
+    }
+
+  }
+}
